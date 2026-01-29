@@ -1,0 +1,80 @@
+
+╔═══════════════════════════════════════════════════════════╗
+║                       MSME Schemes to Find                      ║
+╚═══════════════════════════════════════════════════════════╝
+
+RESEARCH PLAN FOR MSME DOMAIN
+============================================================
+
+SCHEMES TO RESEARCH:
+
+ 1. [ ] PMEGP (Prime Minister's Employment Generation Programme)
+ 2. [ ] CGTMSE (Credit Guarantee Trust for Micro & Small Enterprises)
+ 3. [ ] MUDRA Loan Scheme
+ 4. [ ] Stand-Up India Scheme
+ 5. [ ] ECLGS (Emergency Credit Line Guarantee Scheme)
+ 6. [ ] CLCSS (Credit Linked Capital Subsidy Scheme)
+ 7. [ ] Technology Upgradation Fund
+ 8. [ ] Cluster Development Programme
+ 9. [ ] Marketing Assistance Scheme
+10. [ ] ISO Certification Reimbursement
+11. [ ] ZED Certification
+12. [ ] Market Development Assistance
+13. [ ] Trade Fair Participation Support
+14. [ ] MSME Export Promotion
+15. [ ] State MSME Policies
+
+============================================================
+
+RESEARCH PROCESS FOR EACH SCHEME:
+============================================================
+
+Step 1: SEARCH ON DATA.GOV.IN
+   → Visit: https://data.gov.in
+   → Search for: "<scheme_name>"
+   → Look for: JSON/CSV datasets
+   → If found: Download and save with proper naming
+
+Step 2: SEARCH ON MINISTRY WEBSITE
+   → Find the relevant ministry website
+   → Navigate to "Schemes" section
+   → Look for official scheme page
+   → Download guidelines PDF if available
+
+Step 3: SEARCH ON GOOGLE
+   → Search: "<scheme_name> official guidelines PDF"
+   → Search: "<scheme_name> eligibility benefits"
+   → Look for: .gov.in domain results only
+
+Step 4: DOCUMENT IN TEMPLATE
+   → Use: python scripts/data_collector.py --mode template --domain msme
+   → Fill all fields accurately
+   → Include official links
+   → Verify eligibility criteria
+
+Step 5: CROSS-VERIFY
+   → Check on MyScheme portal: https://www.myscheme.gov.in
+   → Verify details match official sources
+   → Update if any discrepancies
+
+============================================================
+
+TIPS:
+• Focus on ACTIVE schemes only (check last updated date)
+• Prefer Central schemes first (wider applicability)
+• State schemes: focus on major states (KA, MH, TN, UP)
+• Document source URLs for every piece of information
+• If in doubt, mark as "needs_verification" in notes
+
+============================================================
+
+PROGRESS TRACKING:
+Create a file: research_progress_msme.txt
+Mark each scheme as:
+[ ] Not started
+[S] Searched but not found
+[F] Found - needs documentation
+[D] Documented in template
+[V] Verified and saved
+
+============================================================

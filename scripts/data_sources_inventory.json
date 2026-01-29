@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "project": "YOJNA AI",
+    "version": "1.0",
+    "last_updated": "2026-01-29",
+    "total_sources": 15,
+    "collection_status": "in_progress"
+  },
+  "data_sources": {
+    "student_schemes": [
+      {
+        "id": "student_001",
+        "name": "National Scholarship Portal - Central Schemes",
+        "domain": "student",
+        "category": "scholarships",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=scholarship",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "50+",
+        "notes": "Search for: Post Matric Scholarship, Pre Matric Scholarship, Merit cum Means",
+        "status": "pending"
+      },
+      {
+        "id": "student_002",
+        "name": "Ministry of Education Scholarship Schemes",
+        "domain": "student",
+        "category": "education",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/ministry/ministry-education",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "30+",
+        "notes": "Central sector schemes, state scholarships",
+        "status": "pending"
+      },
+      {
+        "id": "student_003",
+        "name": "SC/ST/OBC Scholarship Data",
+        "domain": "student",
+        "category": "scholarships",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=SC%20ST%20scholarship",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "25+",
+        "notes": "Post matric, pre matric for reserved categories",
+        "status": "pending"
+      },
+      {
+        "id": "student_004",
+        "name": "State-wise Scholarship Schemes",
+        "domain": "student",
+        "category": "state_scholarships",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=state%20scholarship",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "100+",
+        "notes": "Karnataka, Maharashtra, UP, TN, etc.",
+        "status": "pending"
+      },
+      {
+        "id": "student_005",
+        "name": "Merit-based National Schemes",
+        "domain": "student",
+        "category": "merit_scholarships",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=merit%20scholarship",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "15+",
+        "notes": "INSPIRE, KVPY, National Talent Search",
+        "status": "pending"
+      }
+    ],
+    "startup_schemes": [
+      {
+        "id": "startup_001",
+        "name": "Startup India Seed Fund Scheme",
+        "domain": "startup",
+        "category": "seed_funding",
+        "source": "startupindia.gov.in / data.gov.in",
+        "url": "https://data.gov.in/search/site?query=startup%20india",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "20+",
+        "notes": "SISFS - up to 20 lakhs grant",
+        "status": "pending"
+      },
+      {
+        "id": "startup_002",
+        "name": "DPIIT Recognized Startup Benefits",
+        "domain": "startup",
+        "category": "recognition_benefits",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/ministry/ministry-commerce-and-industry",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "10+",
+        "notes": "Tax exemptions, IPR support, compliance benefits",
+        "status": "pending"
+      },
+      {
+        "id": "startup_003",
+        "name": "Atal Innovation Mission Schemes",
+        "domain": "startup",
+        "category": "incubation",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=atal%20innovation",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "15+",
+        "notes": "AIM, ATL, AIC - incubation support",
+        "status": "pending"
+      },
+      {
+        "id": "startup_004",
+        "name": "State Startup Policies",
+        "domain": "startup",
+        "category": "state_startup",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=state%20startup%20policy",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "50+",
+        "notes": "Karnataka, Maharashtra, TN, Telangana startup funds",
+        "status": "pending"
+      },
+      {
+        "id": "startup_005",
+        "name": "Technology Development Board Schemes",
+        "domain": "startup",
+        "category": "technology_funding",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=technology%20development",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "8+",
+        "notes": "R&D funding for tech startups",
+        "status": "pending"
+      }
+    ],
+    "msme_schemes": [
+      {
+        "id": "msme_001",
+        "name": "MSME Credit Guarantee Schemes",
+        "domain": "msme",
+        "category": "credit_guarantee",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=msme%20credit",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "10+",
+        "notes": "CGTMSE, ECLGS schemes",
+        "status": "pending"
+      },
+      {
+        "id": "msme_002",
+        "name": "Prime Minister Employment Generation Programme",
+        "domain": "msme",
+        "category": "employment_subsidy",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=PMEGP",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "5+",
+        "notes": "15-35% subsidy for new enterprises",
+        "status": "pending"
+      },
+      {
+        "id": "msme_003",
+        "name": "MSME Technology Upgradation Schemes",
+        "domain": "msme",
+        "category": "technology",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/ministry/ministry-micro-small-and-medium-enterprises",
+        "format": "JSON/CSV",
+        "priority": "HIGH",
+        "estimated_schemes": "12+",
+        "notes": "CLCSS, technology upgradation fund",
+        "status": "pending"
+      },
+      {
+        "id": "msme_004",
+        "name": "MSME Export Promotion Schemes",
+        "domain": "msme",
+        "category": "export_support",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=msme%20export",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "8+",
+        "notes": "Market development, export assistance",
+        "status": "pending"
+      },
+      {
+        "id": "msme_005",
+        "name": "State MSME Subsidies and Loans",
+        "domain": "msme",
+        "category": "state_msme",
+        "source": "data.gov.in",
+        "url": "https://data.gov.in/search/site?query=state%20msme",
+        "format": "JSON/CSV",
+        "priority": "MEDIUM",
+        "estimated_schemes": "40+",
+        "notes": "State-specific MSME incentives",
+        "status": "pending"
+      }
+    ]
+  },
+  "alternative_sources": {
+    "manual_collections": [
+      {
+        "name": "MyScheme Portal Scheme List",
+        "url": "https://www.myscheme.gov.in",
+        "method": "Manual browse and document",
+        "priority": "HIGH",
+        "notes": "Browse categories, document scheme details manually in structured format"
+      },
+      {
+        "name": "Ministry Websites Direct",
+        "urls": [
+          "https://www.education.gov.in/en/scholarships",
+          "https://www.startupindia.gov.in",
+          "https://msme.gov.in/schemes"
+        ],
+        "method": "Manual documentation",
+        "priority": "MEDIUM",
+        "notes": "Official scheme PDFs and guidelines"
+      }
+    ],
+    "api_sources": [
+      {
+        "name": "data.gov.in API",
+        "url": "https://data.gov.in/ogpl/apis",
+        "method": "API key required",
+        "priority": "LOW",
+        "notes": "Requires registration, use only if needed"
+      }
+    ]
+  },
+  "collection_workflow": {
+    "step_1": "Search data.gov.in for each query term",
+    "step_2": "Download JSON/CSV datasets available",
+    "step_3": "Save to data/raw/ with proper naming",
+    "step_4": "Update status in this inventory",
+    "step_5": "Validate downloads using validation script",
+    "step_6": "Document any missing data points"
+  },
+  "naming_convention": {
+    "format": "domain_category_source_date.json",
+    "examples": [
+      "student_scholarship_nsp_20260129.json",
+      "startup_seedfund_startupindia_20260129.json",
+      "msme_credit_cgtmse_20260129.json"
+    ]
+  }
+}
