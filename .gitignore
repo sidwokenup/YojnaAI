@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (Avoid pushing huge JSON/HTML/BIN files)
+data/raw_html/
+data/processed/faiss_index.bin
+data/processed/yojna_master.json
+data/processed/yojna_master_cleaned.json
+data/processed/metadata.json
+
+# IDE
+.vscode/
+.idea/
